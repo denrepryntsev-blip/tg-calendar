@@ -1,0 +1,42 @@
+{
+  "name": "tg-calendar-assistant",
+  "version": "1.0.0",
+  "description": "AI Calendar Assistant Telegram Bot",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx watch src/index.ts",
+    "lint": "eslint src/**/*.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "telegram",
+    "bot",
+    "calendar",
+    "ai",
+    "openai",
+    "google-calendar"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.6.7",
+    "dotenv": "^16.4.1",
+    "express": "^5.2.1",
+    "fluent-ffmpeg": "^2.1.2",
+    "googleapis": "^131.0.0",
+    "openai": "^4.28.0",
+    "telegraf": "^4.15.3"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/fluent-ffmpeg": "^2.1.24",
+    "@types/node": "^20.11.16",
+    "tsx": "^4.7.0",
+    "typescript": "^5.3.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

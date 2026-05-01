@@ -1,0 +1,50 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Temp files
+temp/
+*.tmp
+*.temp
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Google credentials (if stored as file)
+credentials.json
+token.json
+service-account.json
+
+# OAuth token store (contains user refresh tokens — never commit)
+data/tokens.json
+data/*.json
+
+# Test coverage
+coverage/
+
+# Debug
+.debug/
+
+# Claude Code local settings (machine-specific)
+.claude/settings.local.json
+.claude/worktrees/
