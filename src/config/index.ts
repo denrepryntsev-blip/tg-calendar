@@ -22,9 +22,9 @@ export const config = {
     clientId: process.env.GOOGLE_CLIENT_ID || '',
     clientSecret: process.env.GOOGLE_CLIENT_SECRET || '',
     /** Public URL where Google will redirect after auth. e.g. https://example.com/oauth/callback or http://localhost:3000/oauth/callback */
-    redirectUri: process.env.GOOGLE_REDIRECT_URI || 'http://localhost:3000/oauth/callback',
+    redirectUri: process.env.GOOGLE_REDIRECT_URI || 'http://localhost:3001/oauth/callback',
     /** Where OAuth callback server listens */
-    oauthServerPort: parseInt(process.env.OAUTH_SERVER_PORT || '3000', 10),
+    oauthServerPort: parseInt(process.env.OAUTH_SERVER_PORT || '3001', 10),
     /** Default calendar id per user. 'primary' = user's main calendar. */
     defaultCalendarId: process.env.GOOGLE_CALENDAR_ID || 'primary',
     /** Token storage location (JSON file). */
